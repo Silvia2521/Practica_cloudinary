@@ -1,0 +1,18 @@
+body {
+    background-color: #f0f2f5;
+}
+
+.card {
+    border-radius: 8px;
+}
+
+#imgPreview {
+    max-width: 100%;
+}
+
+#imgResultado {
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    border: 2px solid green;
+}
